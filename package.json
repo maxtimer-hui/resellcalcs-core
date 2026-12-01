@@ -1,0 +1,12 @@
+{
+  "name": "resellcalcs-core",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2026 US marketplace fee, payout, reverse-pricing, and Whatnot live-show profit formulas for Depop, Whatnot, Poshmark, Mercari, TikTok Shop, and eBay.",
+  "type": "module",
+  "main": "src/fees.mjs",
+  "homepage": "https://resellcalcs.com",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/fees.test.mjs"
+  }
+}
